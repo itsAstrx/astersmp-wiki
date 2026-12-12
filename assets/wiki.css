@@ -53,7 +53,7 @@ code, kbd{ font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fon
 .site-header{ position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 2px solid var(--border) }
 .header-inner{ max-width: 1180px; margin: 0 auto; padding: 0 22px; height: var(--header-h); display: flex; align-items: center; gap: 16px }
 .brand{ display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); margin-right: auto; flex-shrink: 0 }
-.brand img{ width: 40px; height: 40px }
+.brand .brand-logo{ width: auto; height: 50px }
 .brand-name{ font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1 }
 .brand-tag{ font-family: var(--font-pixel); font-size: .85rem; color: var(--primary); margin-left: 2px }
 .nav{ display: flex; gap: 2px; align-items: center }
@@ -188,3 +188,7 @@ td .alias{ display: block; color: var(--text-500); font-size: .85rem; margin-top
 .sr-only{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
 .home-grid{ grid-template-columns: 1fr }
 @media (min-width: 640px){ .home-grid{ grid-template-columns: repeat(2, 1fr) } }
+.hero-logo{ display: flex; flex-direction: column; align-items: center; gap: 6px }
+.hero-logo img{ width: min(380px, 80vw); height: auto; filter: drop-shadow(0 10px 18px rgba(112,80,192,.18)) }
+.hero-logo span{ font-family: var(--font-pixel); font-weight: 500; font-size: clamp(1.3rem, 3vw, 1.7rem); color: var(--primary-strong) }
+@media (max-width: 420px){ .brand .brand-logo{ height: 42px } }
