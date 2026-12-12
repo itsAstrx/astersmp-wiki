@@ -16,6 +16,8 @@ Plain HTML and CSS. There is no build step: edit a page and push.
 | `assets/wiki.js` | Phone menu, "On this page" highlight, command filter |
 | `assets/icons/` | Pixel icons from the store theme |
 
+When you change `assets/wiki.css` or `assets/wiki.js`, raise the `?v=` number on their links in every page, so browsers fetch the new file instead of a cached one.
+
 The header and footer are repeated in every page. Change them in all five pages, and in `404.html`, which uses root-relative links (`/assets/...`).
 
 ## Placeholders
