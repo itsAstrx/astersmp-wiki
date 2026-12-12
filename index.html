@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AsterSMP Wiki</title>
+<meta name="description" content="The player wiki for AsterSMP, a small, friendly Minecraft survival server.">
+<link rel="icon" type="image/png" href="assets/icons/rank-aster.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Pixelify+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <img class="px" src="assets/icons/rank-aster.png" alt="" width="40" height="40">
+      <span class="brand-name">AsterSMP</span><span class="brand-tag">wiki</span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Wiki sections">
+      <a href="getting-started.html">Getting started</a>
+      <a href="economy.html">Economy &amp; Asters</a>
+      <a href="ranks.html">Ranks, keys &amp; Aster+</a>
+      <a href="commands.html">Commands &amp; features</a>
+    </nav>
+    <a class="btn btn-primary btn-store" href="https://store.astersmp.fun"><img class="px" src="assets/icons/coin.png" alt="" width="24" height="24"><span>Store</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <img class="px hero-art" src="assets/icons/rank-aster.png" alt="" width="96" height="96">
+    <h1>AsterSMP Wiki</h1>
+    <p>A small, friendly survival server. No griefing, no drama, just a slower kind of Minecraft and people who are glad you showed up.</p>
+    <div class="ip-chip"><span class="label">Server</span><code>play.astersmp.fun</code><button class="btn btn-primary" type="button" id="copy-ip">Copy</button></div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="getting-started.html">Start here</a>
+      <a class="btn btn-secondary" href="https://discord.gg/astersmp">Join the Discord</a>
+    </div>
+  </section>
+  <div class="page no-toc home-tiles">
+    <div class="grid home-grid">
+      <a class="card tile" href="getting-started.html">
+        <img class="px" src="assets/icons/rank-bud.png" alt="" width="72" height="72">
+        <strong>Getting started</strong>
+        <span>Joining, your first home, claims, worlds and the rules.</span>
+        <span class="go">Read →</span>
+      </a>
+      <a class="card tile" href="economy.html">
+        <img class="px" src="assets/icons/cat-asters.png" alt="" width="72" height="72">
+        <strong>Economy &amp; Asters</strong>
+        <span>Earning, selling, the daily market, and what things cost.</span>
+        <span class="go">Read →</span>
+      </a>
+      <a class="card tile" href="ranks.html">
+        <img class="px" src="assets/icons/cat-ranks.png" alt="" width="72" height="72">
+        <strong>Ranks, keys &amp; Aster+</strong>
+        <span>Bud to Aster, Vote keys, and the Aster+ membership.</span>
+        <span class="go">Read →</span>
+      </a>
+      <a class="card tile" href="commands.html">
+        <img class="px" src="assets/icons/cat-cosmetics.png" alt="" width="72" height="72">
+        <strong>Commands &amp; features</strong>
+        <span>Every player command, plus Veinminer, the Index, settings and more.</span>
+        <span class="go">Read →</span>
+      </a>
+    </div>
+    <div class="callout note">
+      <img class="px" src="assets/icons/coin.png" alt="" width="32" height="32">
+      <p>In game, right-click the <strong>❀ Survival Menu</strong> book in your hotbar, or type <code>/help</code>, to see everything you can do.</p>
+    </div>
+  </div>
+</main>
+<script>
+  document.getElementById('copy-ip').addEventListener('click', function(){
+    var b = this;
+    navigator.clipboard.writeText('play.astersmp.fun').then(function(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1500); });
+  });
+</script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>AsterSMP Wiki</span>
+    <nav aria-label="Footer">
+      <a href="getting-started.html">Getting started</a>
+      <a href="economy.html">Economy</a>
+      <a href="ranks.html">Ranks</a>
+      <a href="commands.html">Commands</a>
+      <a href="https://store.astersmp.fun">Store</a>
+      <a href="https://discord.gg/astersmp">Discord</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/wiki.js"></script>
+</body>
+</html>

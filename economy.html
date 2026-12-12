@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy & Asters · AsterSMP Wiki</title>
+<meta name="description" content="How money and Asters work on AsterSMP: earning, spending, shops and the daily market.">
+<link rel="icon" type="image/png" href="assets/icons/rank-aster.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Pixelify+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <img class="px" src="assets/icons/rank-aster.png" alt="" width="40" height="40">
+      <span class="brand-name">AsterSMP</span><span class="brand-tag">wiki</span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Wiki sections">
+      <a href="getting-started.html">Getting started</a>
+      <a href="economy.html" aria-current="page">Economy &amp; Asters</a>
+      <a href="ranks.html">Ranks, keys &amp; Aster+</a>
+      <a href="commands.html">Commands &amp; features</a>
+    </nav>
+    <a class="btn btn-primary btn-store" href="https://store.astersmp.fun"><img class="px" src="assets/icons/coin.png" alt="" width="24" height="24"><span>Store</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<div class="page">
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ol>
+      <li><a href="#asters">Asters</a></li>
+      <li><a href="#balance">Your balance</a></li>
+      <li><a href="#earning">Earning</a></li>
+      <li><a href="#market">The daily market</a></li>
+      <li><a href="#trading">Shops &amp; trading</a></li>
+      <li><a href="#spending">Spending</a></li>
+      <li><a href="#packs">Aster packs</a></li>
+      <li><a href="#bloom">Bloom Score</a></li>
+    </ol>
+  </aside>
+  <main class="content" id="main">
+    <div class="page-head">
+      <img class="px" src="assets/icons/cat-asters.png" alt="" width="96" height="96">
+      <div>
+        <p class="eyebrow">Money on AsterSMP</p>
+        <h1>Economy &amp; Asters</h1>
+      </div>
+    </div>
+    <p class="lede">How you earn, spend and trade on AsterSMP.</p>
+
+    <section id="asters">
+      <h2>Asters</h2>
+      <div class="callout">
+        <img class="px" src="assets/icons/coin.png" alt="" width="32" height="32">
+        <p><strong>Asters</strong> are AsterSMP's currency. You can get them as a birthday gift, from Aster+, or as packs from the <a href="https://store.astersmp.fun">store</a>.</p>
+      </div>
+      <!-- Owner note: store Aster packs are delivered with "/asters give", while the birthday gift is paid with "/eco give". Confirm whether these are the same balance. -->
+      <p class="ph">How Asters relate to your <code>/bal</code> money, <code>/coins</code> and <code>/blooms</code>: whether they are the same balance or separate currencies.</p>
+    </section>
+
+    <section id="balance">
+      <h2>Your balance</h2>
+      <p>These commands are on the <strong>Shops &amp; Money</strong> page of <code>/help</code>:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>/bal</code></td><td>Your money</td></tr>
+            <tr><td><code>/coins</code></td><td>Your coins</td></tr>
+            <tr><td><code>/blooms</code></td><td>Your blooms</td></tr>
+            <tr><td><code>/baltop</code></td><td>Richest players</td></tr>
+            <tr><td><code>/pay</code></td><td>Send someone money. From the help menu you can pick the player and amount without typing.</td></tr>
+            <tr><td><code>/store</code></td><td>The server store</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Your balance also shows on the Wallet page of your <code>/profile</code>.</p>
+    </section>
+
+    <section id="earning">
+      <h2>Earning</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Selling</h3>
+          <p><code>/sell</code> sells the item in your hand. <code>/sellgui</code> sells many items at once. Check <a href="#market">today's market</a> for boosted prices first.</p>
+        </div>
+        <div class="card">
+          <h3>Login streaks</h3>
+          <p>A 7-day login streak adds <strong>500</strong> to your balance. See <a href="getting-started.html#daily">all streak rewards</a>.</p>
+        </div>
+        <div class="card">
+          <h3>Your birthday</h3>
+          <p>Set it with <code>/birthday set MM-DD</code>. On the day you get <strong>50 Asters</strong>, a glinting cake, a firework, and the whole server is told to wish you well.</p>
+        </div>
+        <div class="card">
+          <h3>Jobs &amp; activities</h3>
+          <p><code>/jobs</code>: pick a job and earn money. The help menu also lists <code>/quests</code>, <code>/fish</code>, <code>/mine</code>, <code>/levels</code> and <code>/vote</code>.</p>
+          <p class="ph">Which jobs exist and what each pays.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="market">
+      <h2>The daily market</h2>
+      <p>Each day, one item in each shop category is <strong>boosted</strong> and sells for <strong>1.5×</strong> its normal price. Run <code>/market</code> (or <code>/boosts</code>) to see today's boosted items and how long until the next change.</p>
+      <ul>
+        <li>The categories are Crops, Ores, Building Materials and Mob Drops.</li>
+        <li>Boosted items show <strong>(BOOSTED)</strong> in the shop.</li>
+        <li>A boosted sell price never goes above 95% of the cheapest price you could buy the item for.</li>
+      </ul>
+      <p class="ph">When the market changes each day, and how to open the shop.</p>
+    </section>
+
+    <section id="trading">
+      <h2>Shops &amp; trading</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>/ah</code></td><td>Auction house</td></tr>
+            <tr><td><code>/qs</code></td><td>Your chest shops (QuickShop)</td></tr>
+            <tr><td><code>/pw</code></td><td>Player warps</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ph">How to set up a chest shop and sell on the auction house, with any fees or listing limits.</p>
+      <div class="callout tip">
+        <img class="px" src="assets/icons/cat-keys.png" alt="" width="32" height="32">
+        <p>Scamming in trades is against the rules. Take a screenshot of big deals.</p>
+      </div>
+    </section>
+
+    <section id="spending">
+      <h2>Spending</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Cost</th><th>Details</th></tr></thead>
+          <tbody>
+            <tr><td>Gift wrapping</td><td>$5,000</td><td><code>/gift &lt;player&gt;</code> wraps the item in your hand for an online player.</td></tr>
+            <tr><td>Signing an item</td><td>$20,000</td><td><code>/signature</code> signs the item in your hand with your name.</td></tr>
+            <tr><td>Timestamping a signed item</td><td>$10,000</td><td>Only the original signer can do this.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>More details on gifts and signatures are on <a href="commands.html#items">Commands &amp; features</a>.</p>
+    </section>
+
+    <section id="packs">
+      <h2>Aster packs</h2>
+      <p>You can buy Asters on the <a href="https://store.astersmp.fun">store</a>. They are added to your balance on AsterSMP as soon as you pay. Larger packs include free bonus Asters.</p>
+      <div class="packs">
+        <div class="pack"><img class="px" src="assets/icons/pack-1.png" alt="" width="72" height="72"><b>1,000</b><small>Asters</small><span class="nobonus">No bonus</span></div>
+        <div class="pack"><img class="px" src="assets/icons/pack-2.png" alt="" width="72" height="72"><b>2,800</b><small>Asters</small><span class="bonus">+250 free</span></div>
+        <div class="pack"><img class="px" src="assets/icons/pack-3.png" alt="" width="72" height="72"><b>5,200</b><small>Asters</small><span class="bonus">+500 free</span></div>
+        <div class="pack"><img class="px" src="assets/icons/pack-4.png" alt="" width="72" height="72"><b>8,600</b><small>Asters</small><span class="bonus">+1,100 free</span></div>
+        <div class="pack"><img class="px" src="assets/icons/pack-5.png" alt="" width="72" height="72"><b>13,500</b><small>Asters</small><span class="bonus">+1,500 free</span></div>
+      </div>
+      <p><a href="ranks.html#aster-plus">Aster+</a> members also get 1,000 Asters every month.</p>
+      <p class="ph">What Asters can be spent on.</p>
+    </section>
+
+    <section id="bloom">
+      <h2>Bloom Score</h2>
+      <p>Your Bloom Score is a reputation number on your profile. It isn't money.</p>
+      <ul>
+        <li>Everyone starts at 100. The score can go from 0 to 500.</li>
+        <li>A friend can <code>/endorse</code> you for +5. You must be online, and each player can endorse once every 7 days.</li>
+        <li>It slowly goes down by 0.5 a day.</li>
+      </ul>
+    </section>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>AsterSMP Wiki</span>
+    <nav aria-label="Footer">
+      <a href="getting-started.html">Getting started</a>
+      <a href="economy.html">Economy</a>
+      <a href="ranks.html">Ranks</a>
+      <a href="commands.html">Commands</a>
+      <a href="https://store.astersmp.fun">Store</a>
+      <a href="https://discord.gg/astersmp">Discord</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/wiki.js"></script>
+</body>
+</html>

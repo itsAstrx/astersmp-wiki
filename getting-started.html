@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · AsterSMP Wiki</title>
+<meta name="description" content="How to join AsterSMP, your first steps on the server, and the server rules.">
+<link rel="icon" type="image/png" href="assets/icons/rank-aster.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Pixelify+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <img class="px" src="assets/icons/rank-aster.png" alt="" width="40" height="40">
+      <span class="brand-name">AsterSMP</span><span class="brand-tag">wiki</span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Wiki sections">
+      <a href="getting-started.html" aria-current="page">Getting started</a>
+      <a href="economy.html">Economy &amp; Asters</a>
+      <a href="ranks.html">Ranks, keys &amp; Aster+</a>
+      <a href="commands.html">Commands &amp; features</a>
+    </nav>
+    <a class="btn btn-primary btn-store" href="https://store.astersmp.fun"><img class="px" src="assets/icons/coin.png" alt="" width="24" height="24"><span>Store</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<div class="page">
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ol>
+      <li><a href="#join">Joining the server</a></li>
+      <li><a href="#pack">The resource pack</a></li>
+      <li><a href="#first-steps">Your first steps</a></li>
+      <li><a href="#claims">Protecting your builds</a></li>
+      <li><a href="#worlds">Worlds</a></li>
+      <li><a href="#daily">Come back daily</a></li>
+      <li><a href="#rules">Rules</a></li>
+      <li><a href="#help">Getting help</a></li>
+    </ol>
+  </aside>
+  <main class="content" id="main">
+    <div class="page-head">
+      <img class="px" src="assets/icons/rank-bud.png" alt="" width="96" height="96">
+      <div>
+        <p class="eyebrow">New here?</p>
+        <h1>Getting started</h1>
+      </div>
+    </div>
+    <p class="lede">AsterSMP is a small, friendly survival server. No griefing, no drama, just a slower kind of Minecraft. This page gets you from the server list to your first home.</p>
+
+    <section id="join">
+      <h2>Joining the server</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th scope="row">Server address</th><td><code>play.astersmp.fun</code></td></tr>
+            <tr><th scope="row">Java version</th><td><span class="ph">Supported Minecraft versions</span></td></tr>
+            <tr><th scope="row">Bedrock</th><td>Bedrock players can join too. Menus open as forms or chest menus on Bedrock. <span class="ph">Bedrock address and port</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ol class="steps">
+        <li class="card">Open Minecraft, go to <strong>Multiplayer</strong> and choose <strong>Add Server</strong>.</li>
+        <li class="card">Type <code>play.astersmp.fun</code> as the server address and save.</li>
+        <li class="card">Join, and accept the resource pack when you are asked.</li>
+      </ol>
+    </section>
+
+    <section id="pack">
+      <h2>The resource pack</h2>
+      <p>The server sends its resource pack when you join, with the message <em>"Accept the resource pack for the full AsterSMP experience"</em>. The pack is required: if you decline it, you are kicked.</p>
+      <p>If you'd rather play without it, run <code>/rptoggle</code>, or turn off <strong>Resource Pack</strong> in <code>/settings</code>. While it is off, you are not kicked for declining.</p>
+    </section>
+
+    <section id="first-steps">
+      <h2>Your first steps</h2>
+      <div class="callout note">
+        <img class="px" src="assets/icons/rank-bloom.png" alt="" width="32" height="32">
+        <p>You'll find a <strong>❀ Survival Menu</strong> book in the last slot of your hotbar. Right-click it at any time to open the help menu. It can't be dropped or lost, and it stays with you when you die.</p>
+      </div>
+      <ol class="steps">
+        <li class="card"><strong>Take the tour.</strong> <code>/guide</code> is a short three-page welcome guide.</li>
+        <li class="card"><strong>Read the rules.</strong> <code>/rules</code> opens them in game. They are also <a href="#rules">below</a>.</li>
+        <li class="card"><strong>Head into the wild.</strong> <code>/rtp</code> lets you pick a world and sends you to a random safe spot. Stand still for the 3-second countdown.</li>
+        <li class="card"><strong>Set a home.</strong> <code>/sethome &lt;name&gt;</code> saves your spot, and <code>/home &lt;name&gt;</code> takes you back. <code>/homes</code> opens a menu where you can rename homes, change their icons or delete them. Your rank decides how many homes you can have.</li>
+        <li class="card"><strong>Claim your build.</strong> See <a href="#claims">Protecting your builds</a>.</li>
+        <li class="card"><strong>Make it yours.</strong> Set up your <code>/profile</code>, pick a join message with <code>/joinmessage</code>, and look through <code>/settings</code>.</li>
+      </ol>
+      <p>Everything else is in the help menu: <code>/help</code> (also <code>/menu</code> or <code>/?</code>). For a full list, see <a href="commands.html">Commands &amp; features</a>.</p>
+    </section>
+
+    <section id="claims">
+      <h2>Protecting your builds</h2>
+      <p>Always claim your builds. Players you trust in a claim are your responsibility. The help menu's <strong>Claims</strong> page has these commands:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>/claim</code></td><td>Claim the land you're standing on</td></tr>
+            <tr><td><code>/claimlist</code></td><td>All your claims and claim blocks</td></tr>
+            <tr><td><code>/trust</code></td><td>Let a player build in this claim</td></tr>
+            <tr><td><code>/containertrust</code></td><td>Let a player use chests here</td></tr>
+            <tr><td><code>/accesstrust</code></td><td>Let a player use doors and buttons here</td></tr>
+            <tr><td><code>/permissiontrust</code></td><td>Let a player manage trust here</td></tr>
+            <tr><td><code>/untrust</code></td><td>Take a player's trust away</td></tr>
+            <tr><td><code>/trustlist</code></td><td>Who is trusted in this claim</td></tr>
+            <tr><td><code>/subdivideclaims</code></td><td>Shovel mode: make sub-claims</td></tr>
+            <tr><td><code>/banfromclaim</code></td><td>Keep a player out of this claim</td></tr>
+            <tr><td><code>/unbanfromclaim</code></td><td>Let a banned player back in</td></tr>
+            <tr><td><code>/banfromclaimlist</code></td><td>Who is banned from this claim</td></tr>
+            <tr><td><code>/claimexplosions</code></td><td>Toggle explosions in this claim</td></tr>
+            <tr><td><code>/trapped</code></td><td>Get out if you're stuck in someone's claim</td></tr>
+            <tr><td><code>/unclaim</code></td><td>Delete the claim you're standing in</td></tr>
+            <tr><td><code>/abandonallclaims</code></td><td>Delete ALL your claims</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ph">How to claim with the golden shovel, how many claim blocks new players start with, and how to earn more.</p>
+    </section>
+
+    <section id="worlds">
+      <h2>Worlds</h2>
+      <p><code>/rtp</code> shows these worlds:</p>
+      <div class="grid grid-2">
+        <div class="card"><h3>Overworld</h3><p>The main survival world. You land up to 8,000 blocks out. You can also pick a biome to land in.</p></div>
+        <div class="card"><h3>Resource World</h3><p>For gathering materials. You land up to 3,000 blocks out.</p><ul><li>Resets on the 1st of every month.</li><li>Claims are disabled, so nothing you build will last.</li><li><code>/sethome</code> and <code>/home</code> are disabled here.</li></ul></div>
+        <div class="card"><h3>Nether</h3><p>You land up to 15,000 blocks out. Hidden while staff have the Nether closed.</p></div>
+        <div class="card"><h3>The End</h3><p>You land up to 15,000 blocks out. Hidden while staff have the End closed.</p></div>
+      </div>
+      <p>Random teleports have a 5-minute cooldown, and you can use at most 2 every 5 minutes. Biome-picker teleports are limited to 10 every 3 hours.</p>
+    </section>
+
+    <section id="daily">
+      <h2>Come back daily</h2>
+      <p>Each day you join adds to your login streak. Miss a day and the streak goes back to 1. The day changes at midnight India time (IST). Check your streak with <code>/streak</code>, or the top 10 with <code>/streak top</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Streak</th><th>Reward</th></tr></thead>
+          <tbody>
+            <tr><td>3 days</td><td>8 bread</td></tr>
+            <tr><td>7 days</td><td>500 added to your balance (<code>/bal</code>)</td></tr>
+            <tr><td>14 days</td><td>1 diamond</td></tr>
+            <tr><td>30 days</td><td>The VIP rank <span class="ph">What VIP gives</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If you miss a reward because you were offline, you get it the next time you join.</p>
+    </section>
+
+    <section id="rules">
+      <h2>Rules</h2>
+      <p>Be kind. Always. Use common sense. Not knowing a rule isn't an excuse. The rules apply in game, on Discord and in voice chat. You can appeal at <a href="https://discord.gg/astersmp">discord.gg/astersmp</a>.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Behavior</h3>
+          <ul>
+            <li>Zero tolerance for hate, slurs, or discrimination</li>
+            <li>No jokes about race, gender, or identity</li>
+            <li>No harassment — targeting, name-calling, following to provoke</li>
+            <li>No threats of any kind</li>
+            <li>Target's past doesn't excuse bullying them</li>
+            <li>No drama, callouts, or stirring beef</li>
+            <li>Respect staff — appeal, don't argue</li>
+            <li>Don't impersonate staff or players</li>
+            <li>Don't try to dodge punishments with alts</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Chat</h3>
+          <ul>
+            <li>English only in global chat</li>
+            <li>No NSFW, controversial, or offensive content</li>
+            <li>No spam, flooding, or excessive CAPS</li>
+            <li>No bypassing the filter</li>
+            <li>No advertising — IPs, "I made a server", etc</li>
+            <li>No excessive begging for items, ranks, or keys</li>
+            <li>Use <code>/ignore</code> instead of arguing</li>
+            <li>Chat is moderated automatically</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Voice chat</h3>
+          <ul>
+            <li>Treat everyone with respect</li>
+            <li>No slurs, hate speech, or NSFW talk</li>
+            <li>Light swears like "wtf" are okay — don't push it</li>
+            <li>No soundboards, earrape, or screaming</li>
+            <li>No streaming other servers in VC — counts as ads</li>
+            <li>Push-to-talk if you're in background noise</li>
+            <li>English in main VC — use rooms for other languages</li>
+            <li>No voice changers to impersonate</li>
+            <li>If it ruins someone else's time — don't do it</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Discord</h3>
+          <ul>
+            <li>Follow Discord's Terms of Service</li>
+            <li>Keep usernames, avatars, and status appropriate</li>
+            <li>No unnecessary pings — especially staff</li>
+            <li>No external links — including in DMs</li>
+            <li>No trolling, scamming, or phishing</li>
+            <li>Don't share your info or anyone else's</li>
+            <li>Use the right channel for the topic</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Gameplay</h3>
+          <ul>
+            <li>No griefing — claimed or not</li>
+            <li>No stealing from claims or unclaimed bases</li>
+            <li>No scamming in trades — screenshot big deals</li>
+            <li>No PvP without consent</li>
+            <li>No TP-trapping — luring with /tpa to kill</li>
+            <li>No lava, mob, or mechanic abuse on PvP-off players</li>
+            <li>No corpse camping</li>
+            <li>No chat-baiting someone into PvP</li>
+            <li>No portal trapping or bedrock breaking</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Builds &amp; claims</h3>
+          <ul>
+            <li>Claim your builds — always</li>
+            <li>Trusted players = your responsibility</li>
+            <li>No offensive or NSFW builds, signs, or books</li>
+            <li>No 1×1 land grabs around other players</li>
+            <li>Leave reasonable space between builds</li>
+            <li>No blocking spawn, paths, or portals</li>
+            <li>No mass terrain destruction with no purpose</li>
+            <li>No spawn griefing — lava casts, water cubes, block spam</li>
+            <li>No safari nets near other players' claims</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Technical</h3>
+          <ul>
+            <li>No hacks or cheat clients — period</li>
+            <li>No X-ray mods or texture packs</li>
+            <li>No duping or glitching</li>
+            <li>No macros, auto-clickers, or AFK farms</li>
+            <li>No minimaps with entity/player radar</li>
+            <li>No Litematica printer, Easy Place, or Free Place</li>
+            <li>No cannons — orbital, pet, or any kind</li>
+            <li>No chunk loaders — found ones are removed</li>
+            <li>No mega-farms that cause lag</li>
+            <li>No bots or scripts on any account</li>
+            <li>Report bugs — don't abuse them</li>
+            <li>Approved mods only: Sodium, Lithium, Fabric API, shaders</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Severe: instant permanent ban</h3>
+          <ul>
+            <li>Doxxing or leaking personal info</li>
+            <li>IRL threats, DDoS threats, violence</li>
+            <li>Hate speech or targeted slurs</li>
+            <li>Duping or major exploit abuse</li>
+            <li>Ban evasion with alt accounts</li>
+            <li>Chargebacks on store purchases</li>
+            <li>Encouraging self-harm or suicide</li>
+            <li>Server crashing, nuking, or lag machines</li>
+            <li>Account selling, buying, or sharing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="help">
+      <h2>Getting help</h2>
+      <ul>
+        <li><code>/help</code> opens the in-game help menu, sorted by topic.</li>
+        <li><code>/report &lt;player&gt; &lt;reason&gt;</code> reports a player to staff. The reason must be 10 to 500 characters, and you can send 3 reports an hour.</li>
+        <li><code>/discord</code> shows our Discord invite, or join at <a href="https://discord.gg/astersmp">discord.gg/astersmp</a>.</li>
+      </ul>
+    </section>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>AsterSMP Wiki</span>
+    <nav aria-label="Footer">
+      <a href="getting-started.html">Getting started</a>
+      <a href="economy.html">Economy</a>
+      <a href="ranks.html">Ranks</a>
+      <a href="commands.html">Commands</a>
+      <a href="https://store.astersmp.fun">Store</a>
+      <a href="https://discord.gg/astersmp">Discord</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/wiki.js"></script>
+</body>
+</html>

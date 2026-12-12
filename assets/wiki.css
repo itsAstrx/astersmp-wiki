@@ -76,7 +76,7 @@ code, kbd{ font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fon
   .menu-toggle{ display: inline-flex }
   .brand-tag{ display: none }
 }
-@media (max-width: 420px){ .site-header .btn-store span{ display: none } .site-header .btn-store{ padding: 8px 10px } }
+@media (max-width: 420px){ .header-inner{ gap: 10px } .site-header .btn-store{ padding: 8px 12px } }
 
 /* ---------- layout ---------- */
 .page{ max-width: 1180px; margin: 0 auto; padding: 36px 22px 80px; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; align-items: start }
@@ -183,3 +183,8 @@ td .alias{ display: block; color: var(--text-500); font-size: .85rem; margin-top
 .footer-inner a:hover{ color: var(--primary-strong) }
 
 @media (prefers-reduced-motion: reduce){ html{ scroll-behavior: auto } .tile{ transition: none } }
+.ip-chip .btn{ padding: 6px 14px; font-size: .85rem; box-shadow: none; border-radius: 999px }
+.home-tiles{ padding-top: 12px }
+.sr-only{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+.home-grid{ grid-template-columns: 1fr }
+@media (min-width: 640px){ .home-grid{ grid-template-columns: repeat(2, 1fr) } }
