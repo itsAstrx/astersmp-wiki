@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Pixelify+Sans:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/wiki.css?v=2">
+<link rel="stylesheet" href="assets/wiki.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,6 +41,7 @@
       <li><a href="#you">Profile &amp; looks</a></li>
       <li><a href="#items">Gifts &amp; signatures</a></li>
       <li><a href="#toggles">Toggles</a></li>
+      <li><a href="#tools">Handy tools</a></li>
       <li><a href="#progress">Progress &amp; collections</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#settings">Settings</a></li>
@@ -68,7 +69,7 @@
       <div class="table-wrap"><table>
         <thead><tr><th>Command</th><th>What it does</th></tr></thead>
         <tbody>
-          <tr data-filter><td><code>/help [category]</code><span class="alias">also /menu, /?</span></td><td>Opens the help menu. The categories are You, Claims, Teleport, Shops &amp; Money, Friends &amp; Chat, Activities, Cosmetics, Toggles &amp; Fun, and Info. The Survival Menu book in your hotbar opens it too.</td></tr>
+          <tr data-filter><td><code>/help [category]</code><span class="alias">also /menu, /?</span></td><td>Opens the help menu. The categories are You, Claims, Teleport, Shops &amp; Money, Friends &amp; Chat, Activities, Cosmetics, Toggles &amp; Fun, Info, and Handy Tools. The Survival Menu book in your hotbar opens it too.</td></tr>
           <tr data-filter><td><code>/guide</code></td><td>A short three-page welcome tour.</td></tr>
           <tr data-filter><td><code>/rules</code></td><td>The server rules, by topic.</td></tr>
           <tr data-filter><td><code>/settings</code><span class="alias">also /prefs</span></td><td>Your personal settings. See <a href="#settings">Settings</a>. <code>/settings style dialog</code> or <code>/settings style chest</code> changes how the menu looks.</td></tr>
@@ -217,6 +218,26 @@
       </table></div>
     </section>
 
+    <section id="tools" data-filter-group>
+      <h2>Handy tools</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr data-filter><td><code>/calc &lt;sum&gt;</code></td><td>Works out a sum, like <code>/calc 27*64</code>, and shows how many stacks it makes. It knows <code>+ - * / ^</code>, brackets and percentages, <code>3s</code> for 3 stacks and <code>5k</code> for 5,000. For everyone, but off while a chat game is running.</td></tr>
+          <tr data-filter><td><code>/sort [inventory|chest]</code></td><td><span class="tag rank-only">Bud and up</span> Tidies the chest, barrel, shulker box or ender chest you're looking at, or your inventory when you aren't looking at one. Your hotbar and armor stay as they are. Chests in someone's claim only work if they let you open them.</td></tr>
+          <tr data-filter><td><code>/notrample [on|off]</code></td><td><span class="tag rank-only">Bud and up</span> Farmland stays farmland when you jump on it, also when you ride a horse or another animal.</td></tr>
+          <tr data-filter><td><code>/pickup</code></td><td><span class="tag rank-only">Bloom and up</span> Opens your list of items to leave on the ground, up to 45. Anything named, enchanted or special is always picked up. <code>/pickup add &lt;item&gt;</code> and <code>/pickup remove &lt;item&gt;</code> work without the menu, and <code>/pickup off</code> pauses the list.</td></tr>
+          <tr data-filter><td><code>/concrete [hand]</code></td><td><span class="tag rank-only">Dawn and up</span> Turns all the concrete powder you carry into concrete, one for one. With <code>hand</code>, only the stack you hold.</td></tr>
+          <tr data-filter><td><code>/remind &lt;time&gt; &lt;what&gt;</code></td><td><span class="tag rank-only">Dawn and up</span> A message and a sound when the time is up, like <code>/remind 10m furnace</code> or <code>/remind 1h30m farm</code>. From 5 seconds to 7 days, 5 at a time. If you're offline by then, you're told when you're back. <code>/remind list</code> shows them and <code>/remind cancel &lt;number&gt;</code> takes one off.</td></tr>
+          <tr data-filter><td><code>/light</code></td><td><span class="tag rank-only">Cosmos and up</span> Marks the spots around you where monsters can spawn, for 30 seconds. Red means at any time, yellow only at night. Only you see it.</td></tr>
+          <tr data-filter><td><code>/autotool [on|off]</code></td><td><span class="tag rank-only">Aster</span> Switches to the right tool in your hotbar when you start mining a block. It does nothing during a fight, and skips tools that are about to break.</td></tr>
+          <tr data-filter><td><code>/unpack [amount]</code></td><td><span class="tag rank-only">Aster</span> Turns the blocks in your hand back into the nine items they were made of, as many as you have room for. The opposite of <code>/condense</code>.</td></tr>
+          <tr data-filter><td><code>/lock</code></td><td><span class="tag rank-only">Aster</span> Locks the item in your hand, so you can't drop it by mistake or put it in <code>/disposal</code>. Use it again to unlock. You still lose the item when you die.</td></tr>
+        </tbody>
+      </table></div>
+      <p>All commands that come with a rank are on the <a href="ranks.html#ranks">ranks page</a>.</p>
+    </section>
+
     <section id="progress" data-filter-group>
       <h2>Progress &amp; collections</h2>
       <div class="table-wrap"><table>
@@ -316,7 +337,7 @@
     <section id="more" data-filter-group>
       <h2>More in /help</h2>
       <p>The help menu lists these too.</p>
-      <p class="ph">Which of these need a rank, and which are not on the server yet</p>
+      <p class="ph">Which of these are not on the server yet</p>
       <div class="table-wrap"><table>
         <thead><tr><th>Command</th><th>What it does</th></tr></thead>
         <tbody>

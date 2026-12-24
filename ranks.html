@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ranks, keys & Aster+ · AsterSMP Wiki</title>
-<meta name="description" content="The AsterSMP ranks, Vote keys and the Aster+ membership, and what each one gives you.">
+<meta name="description" content="The AsterSMP ranks, crate keys and the Aster+ membership, and what each one gives you.">
 <link rel="icon" type="image/png" href="assets/icons/rank-aster.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Pixelify+Sans:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/wiki.css?v=2">
+<link rel="stylesheet" href="assets/wiki.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
     <ol>
       <li><a href="#ranks">Ranks</a></li>
       <li><a href="#aster-plus">Aster+ membership</a></li>
-      <li><a href="#keys">Vote keys &amp; crates</a></li>
+      <li><a href="#keys">Keys &amp; crates</a></li>
       <li><a href="#cosmetics">Cosmetics</a></li>
       <li><a href="#buying">Buying &amp; delivery</a></li>
     </ol>
@@ -54,35 +54,93 @@
 
     <section id="ranks">
       <h2>Ranks</h2>
-      <p>There are five ranks. Each is a one-time purchase.</p>
-      <p class="ph">Whether a higher rank also includes every perk of the ranks below it.</p>
+      <p>There are five ranks. Each is a one-time purchase, and each has all commands of the ranks below it. Every rank can mine spawners and has its own kit, once every 30 days with <code>/kit</code>.</p>
+      <div class="table-wrap rank-table"><table>
+        <thead><tr><th>You get</th><th>Bud</th><th>Bloom</th><th>Dawn</th><th>Cosmos</th><th>Aster</th></tr></thead>
+        <tbody>
+          <tr><td>Homes</td><td>6</td><td>10</td><td>12</td><td>16</td><td>18</td></tr>
+          <tr><td>Player vaults</td><td>4</td><td>8</td><td>10</td><td>14</td><td>16</td></tr>
+          <tr><td>Flight time a day</td><td>1 hour</td><td>3 hours</td><td>4 hours</td><td>16 hours</td><td>No limit</td></tr>
+          <tr><td>Player warps</td><td>5</td><td>7</td><td>8</td><td>12</td><td>14</td></tr>
+          <tr><td>Auction house listings</td><td>7</td><td>15</td><td>20</td><td>30</td><td>35</td></tr>
+          <tr><td>Chest shops</td><td>50</td><td>150</td><td>200</td><td>300</td><td>350</td></tr>
+          <tr><td>Asters, once</td><td>500</td><td>1,000</td><td>1,250</td><td>1,750</td><td>2,000</td></tr>
+          <tr><td>Claim blocks, once</td><td>1,000</td><td>2,000</td><td>2,500</td><td>3,500</td><td>4,000</td></tr>
+        </tbody>
+      </table></div>
       <div class="grid grid-2">
         <div class="card rank">
-          <div class="rank-head"><img class="px" src="assets/icons/rank-bud.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 1</span><h3>Bud</h3></div></div>
+          <div class="rank-head"><img class="px" src="assets/icons/rank-bud.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 1 · 6 commands</span><h3>Bud</h3></div></div>
+          <p>Commands:</p>
           <ul>
-            <li>3 Player Vaults</li>
-            <li>Instant teleport, with no delay</li>
-            <li><code>/craft</code>: open a crafting table anywhere</li>
-            <li>Chat tag: <strong>BUD</strong></li>
+            <li><code>/hat</code>: wear the item in your hand</li>
+            <li><code>/sit</code>: sit down anywhere</li>
+            <li><code>/loom</code>: open a loom</li>
+            <li><code>/antibreak</code>: stop yourself from breaking blocks by accident</li>
+            <li><code>/sort</code>: tidy your inventory or a chest</li>
+            <li><code>/notrample</code>: stop trampling crops when you jump on them</li>
           </ul>
         </div>
         <div class="card rank">
-          <div class="rank-head"><img class="px" src="assets/icons/rank-bloom.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 2</span><h3>Bloom</h3></div></div>
-          <p class="ph">Bloom perks, commands and chat tag.</p>
+          <div class="rank-head"><img class="px" src="assets/icons/rank-bloom.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 2 · 14 commands</span><h3>Bloom</h3></div></div>
+          <p>Everything Bud has, and:</p>
+          <ul>
+            <li><code>/lay</code>: lie down anywhere</li>
+            <li><code>/bellyflop</code>: lie on your belly</li>
+            <li><code>/depth</code>: see how far you are above or below sea level</li>
+            <li><code>/tpahere</code>: ask a player to teleport to you</li>
+            <li><code>/feed</code>: fill your hunger</li>
+            <li><code>/cartographytable</code>: open a cartography table</li>
+            <li><code>/recipe</code>: see how to craft an item</li>
+            <li><code>/pickup</code>: choose items you don't want to pick up</li>
+          </ul>
         </div>
         <div class="card rank">
-          <div class="rank-head"><img class="px" src="assets/icons/rank-dawn.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 3</span><h3>Dawn</h3></div></div>
-          <p class="ph">Dawn perks, commands and chat tag.</p>
+          <div class="rank-head"><img class="px" src="assets/icons/rank-dawn.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 3 · 21 commands</span><h3>Dawn</h3></div></div>
+          <p>Everything Bloom has, and:</p>
+          <ul>
+            <li><code>/crawl</code>: crawl anywhere</li>
+            <li><code>/nick</code>: set your own nickname</li>
+            <li><code>/craft</code>: open a crafting table</li>
+            <li><code>/disposal</code>: open a trash bin</li>
+            <li><code>/stonecutter</code>: open a stonecutter</li>
+            <li><code>/concrete</code>: turn concrete powder into concrete</li>
+            <li><code>/remind</code>: set a reminder for later</li>
+          </ul>
         </div>
         <div class="card rank">
-          <div class="rank-head"><img class="px" src="assets/icons/rank-cosmos.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 4</span><h3>Cosmos</h3></div></div>
-          <p class="ph">Cosmos perks, commands and chat tag.</p>
+          <div class="rank-head"><img class="px" src="assets/icons/rank-cosmos.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 4 · 31 commands</span><h3>Cosmos</h3></div></div>
+          <p>Everything Dawn has, and:</p>
+          <ul>
+            <li><code>/spin</code>: spin in place</li>
+            <li><code>/itemrename</code>: rename the item in your hand</li>
+            <li><code>/enderchest</code>: open your ender chest anywhere</li>
+            <li><code>/smithingtable</code>: open a smithing table</li>
+            <li><code>/anvil</code>: open an anvil</li>
+            <li><code>/heal</code>: restore your health</li>
+            <li><code>/tpauto</code>: accept teleport requests automatically</li>
+            <li><code>/editsign</code>: edit, copy and paste sign text</li>
+            <li><code>/afk</code>: show a message while you're away</li>
+            <li><code>/light</code>: see where mobs can spawn around you</li>
+          </ul>
         </div>
         <div class="card rank">
-          <div class="rank-head"><img class="px" src="assets/icons/rank-aster.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 5</span><h3>Aster</h3></div></div>
-          <p class="ph">Aster perks, commands and chat tag.</p>
+          <div class="rank-head"><img class="px" src="assets/icons/rank-aster.png" alt="" width="48" height="48"><div><span class="rank-tier">Rank 5 · 40 commands</span><h3>Aster</h3></div></div>
+          <p>Everything Cosmos has, and:</p>
+          <ul>
+            <li><code>/grindstone</code>: open a grindstone</li>
+            <li><code>/condense</code>: turn items into blocks</li>
+            <li><code>/seen</code>: see when a player was last online</li>
+            <li><code>/fix</code>: repair the item in your hand</li>
+            <li><code>/fly</code>: fly anywhere, as long as you like</li>
+            <li><code>/skull</code>: get a player's head once a day</li>
+            <li><code>/autotool</code>: switch to the right tool when you mine</li>
+            <li><code>/unpack</code>: turn blocks back into items</li>
+            <li><code>/lock</code>: lock an item so you can't drop it</li>
+          </ul>
         </div>
       </div>
+      <p>How the newer ones work is on the <a href="commands.html#tools">commands page</a>.</p>
     </section>
 
     <section id="aster-plus">
@@ -100,15 +158,15 @@
     </section>
 
     <section id="keys">
-      <h2>Vote keys &amp; crates</h2>
+      <h2>Keys &amp; crates</h2>
       <div class="callout">
         <img class="px" src="assets/icons/cat-keys.png" alt="" width="32" height="32">
-        <p>Vote keys open the <strong>Vote crate at spawn</strong>. Each key gives you one random reward. The store sells them as 1, 3 or 6 keys.</p>
+        <p>There are four crates at spawn: <strong>Nova, Celestia, Solaris and Aster</strong>. Each opens with its own key for one random reward. The store sells the keys one by one and in packs of 3, 5, 10, 15 and 30.</p>
       </div>
       <h3>Getting keys by voting</h3>
       <p class="ph">How many keys a vote gives, and the list of voting sites.</p>
       <h3>Crate rewards</h3>
-      <p class="ph">What can come out of the Vote crate, and any other crates on the server.</p>
+      <p class="ph">What can come out of each crate.</p>
     </section>
 
     <section id="cosmetics">
